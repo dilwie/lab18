@@ -1,0 +1,11 @@
+{
+  "MAE": 17.682128752780375,
+  "RMSE": 28.43119993476663,
+  "R2": 0.9308757180252945,
+  "MAPE_%": 21.866663225956444,
+  "train_time_sec": 0.2652,
+  "infer_time_ms_per_obj": 0.0448,
+  "selected_model": "GradientBoostingRegressor(max_depth=2) + FE",
+  "n_train_val": 1200,
+  "n_test": 300
+}
